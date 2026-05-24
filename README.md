@@ -1,11 +1,11 @@
-# 🔍 NetScout — Network Scanner
+#  NetScout — Network Scanner
 
 A lightweight network scanner written in **pure Python** (no external dependencies).
 Supports ping sweep, port scanning, banner grabbing, OS detection, and JSON/CSV export.
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
@@ -17,7 +17,7 @@ Supports ping sweep, port scanning, banner grabbing, OS detection, and JSON/CSV 
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Clone the repo
@@ -76,7 +76,7 @@ python netscout.py -t 192.168.1.1 --export csv --output results.csv
 
 ---
 
-## 📤 Export Formats
+## Export Formats
 
 ### JSON
 ```json
@@ -136,7 +136,7 @@ ip,hostname,os_guess,port,state,service,banner,latency_ms
 
 ---
 
-## ⚠️ Legal Disclaimer
+##  Legal Disclaimer
 
 This tool is intended for **authorized network auditing and educational purposes only**.
 Always obtain written permission before scanning networks you do not own.
